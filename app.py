@@ -8,6 +8,7 @@ from io import BytesIO
 USERS = {
     "admin": "m7md3mara2025",
     "user": "1234",
+    "user1": "mostafatalaat",
     "torky": "01112224247"
 }
 
